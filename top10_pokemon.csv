@@ -1,0 +1,11 @@
+name,id,height,weight,base_experience,abilities
+bulbasaur,1,7,69,64,"overgrow, chlorophyll"
+ivysaur,2,10,130,142,"overgrow, chlorophyll"
+venusaur,3,20,1000,236,"overgrow, chlorophyll"
+charmander,4,6,85,62,"blaze, solar-power"
+charmeleon,5,11,190,142,"blaze, solar-power"
+charizard,6,17,905,240,"blaze, solar-power"
+squirtle,7,5,90,63,"torrent, rain-dish"
+wartortle,8,10,225,142,"torrent, rain-dish"
+blastoise,9,16,855,239,"torrent, rain-dish"
+caterpie,10,3,29,39,"shield-dust, run-away"
